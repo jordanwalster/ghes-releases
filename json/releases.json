@@ -2,6 +2,16 @@
   {
     "description": null,
     "guid": {
+      "#text": "https://enterprise.github.com/releases/3.23.0",
+      "@isPermaLink": "true"
+    },
+    "link": "https://enterprise.github.com/releases/3.23.0",
+    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
+    "title": "3.23.0"
+  },
+  {
+    "description": null,
+    "guid": {
       "#text": "https://enterprise.github.com/releases/3.22.5",
       "@isPermaLink": "true"
     },
@@ -88,15 +98,5 @@
     "link": "https://enterprise.github.com/releases/3.22.3",
     "pubDate": "Tue, 03 Nov 2026 16:03:22 +0000",
     "title": "3.22.3"
-  },
-  {
-    "description": null,
-    "guid": {
-      "#text": "https://enterprise.github.com/releases/3.21.8",
-      "@isPermaLink": "true"
-    },
-    "link": "https://enterprise.github.com/releases/3.21.8",
-    "pubDate": "Tue, 03 Nov 2026 16:03:21 +0000",
-    "title": "3.21.8"
   }
 ]
