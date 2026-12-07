@@ -2,6 +2,46 @@
   {
     "description": null,
     "guid": {
+      "#text": "https://enterprise.github.com/releases/3.22.8",
+      "@isPermaLink": "true"
+    },
+    "link": "https://enterprise.github.com/releases/3.22.8",
+    "pubDate": "Sat, 05 Dec 2026 16:03:22 +0000",
+    "title": "3.22.8"
+  },
+  {
+    "description": null,
+    "guid": {
+      "#text": "https://enterprise.github.com/releases/3.21.13",
+      "@isPermaLink": "true"
+    },
+    "link": "https://enterprise.github.com/releases/3.21.13",
+    "pubDate": "Sat, 05 Dec 2026 16:03:21 +0000",
+    "title": "3.21.13"
+  },
+  {
+    "description": null,
+    "guid": {
+      "#text": "https://enterprise.github.com/releases/3.20.15",
+      "@isPermaLink": "true"
+    },
+    "link": "https://enterprise.github.com/releases/3.20.15",
+    "pubDate": "Sat, 05 Dec 2026 16:03:20 +0000",
+    "title": "3.20.15"
+  },
+  {
+    "description": null,
+    "guid": {
+      "#text": "https://enterprise.github.com/releases/3.19.19",
+      "@isPermaLink": "true"
+    },
+    "link": "https://enterprise.github.com/releases/3.19.19",
+    "pubDate": "Sat, 05 Dec 2026 16:03:19 +0000",
+    "title": "3.19.19"
+  },
+  {
+    "description": null,
+    "guid": {
       "#text": "https://enterprise.github.com/releases/3.22.7",
       "@isPermaLink": "true"
     },
@@ -58,45 +98,5 @@
     "link": "https://enterprise.github.com/releases/3.21.11",
     "pubDate": "Sun, 22 Nov 2026 16:03:21 +0000",
     "title": "3.21.11"
-  },
-  {
-    "description": null,
-    "guid": {
-      "#text": "https://enterprise.github.com/releases/3.20.13",
-      "@isPermaLink": "true"
-    },
-    "link": "https://enterprise.github.com/releases/3.20.13",
-    "pubDate": "Sun, 22 Nov 2026 16:03:20 +0000",
-    "title": "3.20.13"
-  },
-  {
-    "description": null,
-    "guid": {
-      "#text": "https://enterprise.github.com/releases/3.19.17",
-      "@isPermaLink": "true"
-    },
-    "link": "https://enterprise.github.com/releases/3.19.17",
-    "pubDate": "Sun, 22 Nov 2026 16:03:19 +0000",
-    "title": "3.19.17"
-  },
-  {
-    "description": null,
-    "guid": {
-      "#text": "https://enterprise.github.com/releases/3.23.0",
-      "@isPermaLink": "true"
-    },
-    "link": "https://enterprise.github.com/releases/3.23.0",
-    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
-    "title": "3.23.0"
-  },
-  {
-    "description": null,
-    "guid": {
-      "#text": "https://enterprise.github.com/releases/3.22.5",
-      "@isPermaLink": "true"
-    },
-    "link": "https://enterprise.github.com/releases/3.22.5",
-    "pubDate": "Tue, 17 Nov 2026 16:03:22 +0000",
-    "title": "3.22.5"
   }
 ]
